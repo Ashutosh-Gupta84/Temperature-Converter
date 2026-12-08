@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Temperature Converter</string>
+    <string name="title">Temperature Converter</string>
+    <string name="hint_temperature">Enter a temperature</string>
+    <string name="c_to_f">Celsius → Fahrenheit</string>
+    <string name="f_to_c">Fahrenheit → Celsius</string>
+    <string name="result_placeholder">Result</string>
+    <string name="error_empty">Please enter a temperature</string>
+    <string name="error_invalid">Please enter a valid number</string>
+</resources>
