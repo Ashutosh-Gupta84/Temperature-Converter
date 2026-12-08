@@ -1,5 +1,7 @@
 # Temperature Converter (Android)
 
+[![CI](https://github.com/AlAshutosh/Temp_Convert/actions/workflows/ci.yml/badge.svg)](https://github.com/AlAshutosh/Temp_Convert/actions/workflows/ci.yml)
+
 A simple Android app that converts temperatures between **Celsius and Fahrenheit**.
 
 ## Features
