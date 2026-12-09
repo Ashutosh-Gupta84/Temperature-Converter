@@ -1,10 +1,19 @@
 <resources>
     <string name="app_name">Temperature Converter</string>
     <string name="title">Temperature Converter</string>
-    <string name="hint_temperature">Enter a temperature</string>
-    <string name="c_to_f">Celsius → Fahrenheit</string>
-    <string name="f_to_c">Fahrenheit → Celsius</string>
-    <string name="result_placeholder">Result</string>
-    <string name="error_empty">Please enter a temperature</string>
+    <string name="subtitle">Celsius, Fahrenheit and Kelvin, converted as you type.</string>
+    <string name="convert_from">Convert from</string>
+    <string name="celsius">°C</string>
+    <string name="fahrenheit">°F</string>
+    <string name="kelvin">K</string>
+    <string name="hint_temperature">Temperature</string>
+    <string name="results">Results</string>
+    <string name="how_calculated">How it\'s calculated</string>
+    <string name="quick_picks">Quick picks</string>
+    <string name="preset_freezing">Water freezes</string>
+    <string name="preset_body">Body temperature</string>
+    <string name="preset_boiling">Water boils</string>
+    <string name="preset_absolute_zero">Absolute zero</string>
     <string name="error_invalid">Please enter a valid number</string>
+    <string name="error_absolute_zero">That is colder than absolute zero (0 K)</string>
 </resources>
