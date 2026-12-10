@@ -29,7 +29,7 @@ The latest APK is on the [Releases page](https://github.com/Ashutosh-Gupta84/Tem
 | | |
 |---|---|
 | Language | Java 17 |
-| Android | compileSdk / targetSdk 36, minSdk 26 |
+| Android | compileSdk / targetSdk 37, minSdk 26 |
 | Build | Gradle 9.9, Android Gradle Plugin 9.5, version catalog |
 | UI | Material Components 1.14 (Material 3), AndroidX |
 | Tests | JUnit unit tests, Espresso UI tests on an emulator |
