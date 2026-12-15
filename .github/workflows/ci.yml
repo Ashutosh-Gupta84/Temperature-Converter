@@ -43,7 +43,13 @@ jobs:
           arch: x86_64
           profile: pixel_7
           disable-animations: true
-          script: ./gradlew connectedDebugAndroidTest
+          # Make sure nothing on the emulator (lock screen, a system dialog) takes focus away from the app.
+          script: |
+            adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != "1" ]; do sleep 2; done'
+            adb shell input keyevent KEYCODE_WAKEUP
+            adb shell wm dismiss-keyguard
+            adb shell am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS || true
+            ./gradlew connectedDebugAndroidTest
       - name: Upload UI test report
         if: failure()
         uses: actions/upload-artifact@v7
